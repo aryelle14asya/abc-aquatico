@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "ABC Aquático",
+    "slug": "abc-aquatico",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/logo.png",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0808C1"
+    },
+    "sdkVersion": "54.0.0",
+    "platforms": ["ios", "android"],
+    "web": {
+      "favicon": "./assets/logo.png"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermissions": "Allow ABC Aquático to access your location"
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow ABC Aquático to access your camera"
+        }
+      ]
+    ]
+  }
+}
